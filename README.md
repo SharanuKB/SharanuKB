@@ -1,11 +1,11 @@
-<h1 align="center">Hi 👋, I'm Sharanu</h1>
+<h1 align="center">Hi 👋, I'm SHARANABASAPPA</h1>
 
 <h3 align="center">
 
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Frontend+Developer;Python+Developer;Building+Modern+Web+Projects;HTML+%7C+CSS+%7C+JavaScript+%7C+Python" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Web+Developer;Python+Developer;Building+Modern+Web+Projects;Python+%7C+Java+%7C+JavaScript+%7C+React" alt="Typing Animation" />
 </p>---
 
 ## 👨‍💻 About Me
