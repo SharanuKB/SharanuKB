@@ -1,104 +1,189 @@
-<h1 align="center">Hi 👋, I'm SHARANABASAPPA</h1>
+\<div align="center">
 
-<h3 align="center">
+# 👋 Hey, I'm SHARANABASAPPA
 
-</h3>
+### 💻 Software Developer | Python Developer | Web Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Web+Developer;Python+Developer;Building+Modern+Web+Projects;Python+%7C+Java+%7c+JavaScript+%7c+React" alt="Typing Animation" />
-</p>---
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Python+%7C+Java+%7C+JavaScript;Turning+Ideas+Into+Reality;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Python+%7C+Java+%7C+JavaScript;Turning+Ideas+Into+Reality;Always+Learning+%26+Building)" />
 
-## 👨‍💻 About Me
----
+\<p>   \<img src="[https://komarev.com/ghpvc/?username=SharanuKB&label=Profile%20Views&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=SharanuKB\&label=Profile%20Views\&color=00D9FF\&style=for-the-badge)" /> \</p>
 
-🎓 B.Tech Information Technology Student
-
-
-
-
-🐍 Python Developer
-
-🚀 I enjoy building web applications and working with data.
+\</div>
 
 ---
 
+## 🧑‍💻 About Me
 
+```python
+class Developer:
 
+    def __init__(self):
+        self.name = "SHARANABASAPPA"
+        self.role = "Software Developer"
+        self.education = "B.Tech Information Technology"
+        self.languages = ["Python", "Java", "JavaScript"]
+        self.frontend = ["HTML", "CSS", "JavaScript"]
+        self.backend = ["Python", "Flask"]
+        self.database = ["MySQL", "SQL"]
+        self.tools = ["Git", "GitHub", "VS Code"]
 
+    def current_focus(self):
+        return [
+            "Backend Development",
+            "Full Stack Development",
+            "Data Structures & Algorithms",
+            "Building Real World Projects"
+        ]
 
-🛠️ Skills
+me = Developer()
+```
 
-Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>Programming & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
-</p>---
-
-💻 My Projects
-
-🏋️ FitLife Web Page
-
-A modern fitness website built using HTML, CSS and JavaScript.
-
-✨ Features:
-
-- Responsive design
-- Modern UI
-- Animated sections
-- Navigation menu
-- Fitness-focused layout
-
-🔗 Repository: "FitLife Web Page" (#)
-
----
-
-🎵 Instagram Audio Downloader
-
-A Python/Flask-based web project for downloading audio from supported Instagram content.
-
-✨ Technologies:
-
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
-
-🔗 Repository: "Instagram Audio Downloader" (#)
+- 🎓 B.Tech Information Technology Student.
+- 🐍 Interested in Python and Backend Development.
+- 🌐 Building modern and responsive web applications.
+- 🚀 Learning new technologies and improving problem-solving skills.
+- 🎯 Goal: Become a Professional Software Engineer.
 
 ---
 
-🎯 Guess Number Game
+## ⚡ Tech Stack & Tools
 
-An interactive number guessing game created using HTML, CSS and JavaScript.
+### 🌐 Frontend Development
 
-✨ Features:
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+\</p>
 
-- Random number generation
-- User input
-- Score/attempt tracking
-- Interactive UI
-- Responsive design
+### ⚙️ Programming & Backend
 
-🔗 Repository: "Guess Number" (#)
+\<p> \<img src="[https://skillicons.dev/icons?i=python,java,flask](https://skillicons.dev/icons?i=python,java,flask)" /> \</p>
+
+### 🗄️ Database
+
+\<p> \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" /> \</p>
+
+### 🛠️ Development Tools
+
+\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" /> \</p>
 
 ---
 
-🧮 Modern Calculator
+## 🚀 Featured Projects
 
-A responsive calculator built using HTML, CSS and JavaScript.
+### 🏋️ FitLife – Fitness Website
 
-✨ Features:
+A modern and responsive fitness website.
 
-- Modern interface
-- Arithmetic operations
-- Responsive design
-- JavaScript calculations
+**Tech Stack:** HTML | CSS | JavaScript
 
-🔗 Repository: "Calculator" (#)
+- Responsive user interface.
+- Modern website design.
+- Interactive navigation.
+- Animated sections.
 
-<p align="center">⭐ Thanks for visiting my profile</p>
+### 🎵 Instagram Audio Downloader
+
+A Python Flask-based web application for downloading audio from supported Instagram content.
+
+**Tech Stack:** Python | Flask | HTML | CSS | JavaScript
+
+- Flask backend integration.
+- User-friendly interface.
+- Audio downloading functionality.
+
+### 🎯 Guess The Number
+
+An interactive number guessing game.
+
+**Tech Stack:** HTML | CSS | JavaScript
+
+- Random number generation.
+- Interactive gameplay.
+- Score and attempt tracking.
+
+### 🧮 Modern Calculator
+
+A modern calculator built with JavaScript.
+
+**Tech Stack:** HTML | CSS | JavaScript
+
+- Arithmetic operations.
+- Responsive design.
+- Interactive user interface.
+
+---
+
+## 📊 GitHub Analytics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SharanuKB&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=SharanuKB\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=SharanuKB&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SharanuKB\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SharanuKB&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SharanuKB\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🐍 Contribution Activity
+
+\<div align="center">
+
+\<img src="[https://github.com/SharanuKB/SharanuKB/blob/output/github-contribution-grid-snake.svg](https://github.com/SharanuKB/SharanuKB/blob/output/github-contribution-grid-snake.svg)" alt="Contribution Snake Animation" />
+
+\</div>
+
+---
+
+## 🤝 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/SharanuKB](https://github.com/SharanuKB)">
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<a href="[https://linkedin.com/in/sharanabasappa-k](https://linkedin.com/in/sharanabasappa-k)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 "Code. Learn. Build. Repeat."
+
+⭐ Thanks for visiting my GitHub profile!
+
+**Let's build something amazing together! 🚀**
+
+\</div>
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: SharanuKB
+          outputs: dist/github-contribution-grid-snake.svg
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
