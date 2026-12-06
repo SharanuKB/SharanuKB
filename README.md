@@ -1,162 +1,105 @@
-\<div align="center">
 
-# 👋 Hey, I'm SHARANABASAPPA
+<h1 align="center">Hi 👋, I'm SHARANABASAPPA</h1>
 
-### 💻 Software Developer | Python Developer | Web Developer
+<h3 align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Python+%7C+Java+%7C+JavaScript;Turning+Ideas+Into+Reality;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+Modern+Web+Applications;Python+%7C+Java+%7C+JavaScript;Turning+Ideas+Into+Reality;Always+Learning+%26+Building)" />
+</h3>
 
-\<img src="[https://komarev.com/ghpvc/?username=SharanuKB&label=Profile%20Views&color=00D9FF&style=for-the-badge](https://komarev.com/ghpvc/?username=SharanuKB\&label=Profile%20Views\&color=00D9FF\&style=for-the-badge)" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Web+Developer;Python+Developer;Building+Modern+Web+Projects;Python+%7C+Java+%7c+JavaScript+%7c+React" alt="Typing Animation" />
+</p>---
 
-\</div>
+## 👨‍💻 About Me
+---
+
+🎓 B.Tech Information Technology Student
+
+
+
+
+🐍 Python Developer
+
+🚀 I enjoy building web applications and working with data.
 
 ---
 
-## 🧑‍💻 About Me
 
-```python
-class Developer:
 
-    def __init__(self):
-        self.name = "SHARANABASAPPA"
-        self.role = "Software Developer"
-        self.education = "B.Tech Information Technology"
-        self.languages = ["Python", "Java", "JavaScript"]
-        self.frontend = ["HTML", "CSS", "JavaScript"]
-        self.backend = ["Python", "Flask"]
-        self.database = ["MySQL"]
-        self.tools = ["Git", "GitHub", "VS Code"]
 
-    def current_focus(self):
-        return [
-            "Backend Development",
-            "Full Stack Development",
-            "Data Structures & Algorithms",
-            "Building Real World Projects"
-        ]
 
-me = Developer()
-```
+🛠️ Skills
 
-- 🎓 B.Tech Information Technology Student.
-- 🐍 Interested in Python and Backend Development.
-- 🌐 Building modern and responsive web applications.
-- 🚀 Learning new technologies and improving problem-solving skills.
-- 🎯 Goal: Become a Professional Software Engineer.
+Frontend
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>Programming & Tools
 
-## ⚡ Tech Stack & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>---
 
-### 🌐 Frontend Development
+💻 My Projects
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" /> \</p>
+🏋️ FitLife Web Page
 
-### ⚙️ Programming & Backend
+A modern fitness website built using HTML, CSS and JavaScript.
 
-\<p> \<img src="[https://skillicons.dev/icons?i=python,java,flask](https://skillicons.dev/icons?i=python,java,flask)" /> \</p>
+✨ Features:
 
-### 🗄️ Database
+- Responsive design
+- Modern UI
+- Animated sections
+- Navigation menu
+- Fitness-focused layout
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
-\</p>
-
-### 🛠️ Development Tools
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" /> \</p>
+🔗 Repository: "FitLife Web Page" (#)
 
 ---
 
-## 🚀 Featured Projects
+🎵 Instagram Audio Downloader
 
-### 🏋️ FitLife – Fitness Website
+A Python/Flask-based web project for downloading audio from supported Instagram content.
 
-A modern and responsive fitness website.
+✨ Technologies:
 
-**Tech Stack:** HTML | CSS | JavaScript
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
 
-- Responsive user interface.
-- Modern website design.
-- Interactive navigation.
-- Animated sections.
-
-### 🎵 Instagram Audio Downloader
-
-A Python Flask-based web application for downloading audio from supported Instagram content.
-
-**Tech Stack:** Python | Flask | HTML | CSS | JavaScript
-
-- Flask backend integration.
-- User-friendly interface.
-- Audio downloading functionality.
-
-### 🎯 Guess The Number
-
-An interactive number guessing game.
-
-**Tech Stack:** HTML | CSS | JavaScript
-
-- Random number generation.
-- Interactive gameplay.
-- Score and attempt tracking.
-
-### 🧮 Modern Calculator
-
-A modern calculator built with JavaScript.
-
-**Tech Stack:** HTML | CSS | JavaScript
-
-- Arithmetic operations.
-- Responsive design.
-- Interactive user interface.
+🔗 Repository: "Instagram Audio Downloader" (#)
 
 ---
 
-## 📊 GitHub Analytics
+🎯 Guess Number Game
 
-\<div align="center">
+An interactive number guessing game created using HTML, CSS and JavaScript.
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=SharanuKB&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=SharanuKB\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+✨ Features:
 
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=SharanuKB&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SharanuKB\&theme=tokyonight\&hide_border=true)" />
+- Random number generation
+- User input
+- Score/attempt tracking
+- Interactive UI
+- Responsive design
 
-\<br/>
-
-\<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SharanuKB&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SharanuKB\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-\</div>
-
----
-
-## 🐍 Contribution Activity
-
-\<div align="center">
-
-\<img src="[https://github.com/SharanuKB/SharanuKB/blob/output/github-contribution-grid-snake.svg](https://github.com/SharanuKB/SharanuKB/blob/output/github-contribution-grid-snake.svg)" alt="Contribution Snake Animation" />
-
-\</div>
+🔗 Repository: "Guess Number" (#)
 
 ---
 
-## 🤝 Connect With Me
+🧮 Modern Calculator
 
-\<div align="center">
+A responsive calculator built using HTML, CSS and JavaScript.
 
-\<a href="[https://github.com/SharanuKB](https://github.com/SharanuKB)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+✨ Features:
 
-\<a href="[https://linkedin.com/in/sharanabasappa-k](https://linkedin.com/in/sharanabasappa-k)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a>
+- Modern interface
+- Arithmetic operations
+- Responsive design
+- JavaScript calculations
 
-\</div>
+🔗 Repository: "Calculator" (#)
 
----
-
-\<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-⭐ Thanks for visiting my GitHub profile!
-
-**Let's build something amazing together! 🚀**
-
-\</div>
+<p align="center">⭐ Thanks for visiting my profile</p>
